@@ -1,0 +1,407 @@
+1
+00:00:00,000 --> 00:00:25,000
+So then a bit of background on why there's a term Bayesian. What is specific in the Bayesian probability theory? So I already told that uncertainty is presented with probabilities and then probabilities are updated based on new information.
+
+2
+00:00:25,000 --> 00:00:44,000
+This is named by Thomas Bayes, English non-conformist, Presbyterian minister, mathematician. He was an adept mathematician, but because of being non-conformist, he couldn't get university position.
+
+3
+00:00:44,000 --> 00:01:00,000
+And so because of his religion, he was not able to have the university positions, but he did have the correspondence with other mathematicians.
+
+4
+00:01:00,000 --> 00:01:09,000
+And based on these, it's known that he was quite good. And then he studied also this problem of inverse probability.
+
+5
+00:01:09,000 --> 00:01:24,000
+So what if you have the model and prior how you can update the uncertainty, even then new data.
+
+6
+00:01:24,000 --> 00:01:39,000
+And then he did not invent all and also independently Laplace came up with the same ideas and developed them even further.
+
+7
+00:01:39,000 --> 00:01:48,000
+But Laplace also admitted that this Bayes' paper was published first, which was actually published two years after his death.
+
+8
+00:01:48,000 --> 00:01:55,000
+So there was also Bayes' friend, Richard Price, at a role getting this paper published.
+
+9
+00:01:55,000 --> 00:02:12,000
+When we think about then like the axiomatic basis of Bayesian theory, they are more rigorous proofs developed in 20th century.
+
+10
+00:02:12,000 --> 00:02:29,000
+And if you are interested in overall history, starting from Bayes and along the years about how it was developed and then how it became more popular, this is very nice book.
+
+11
+00:02:29,000 --> 00:02:34,000
+This Theron-Burge-McRain's The Theory That Would Not Die.
+
+12
+00:02:34,000 --> 00:02:42,000
+Before the mid 20th century, there was just probability theory.
+
+13
+00:02:45,000 --> 00:02:49,000
+And the concept of probability was not strictly defined.
+
+14
+00:02:50,000 --> 00:02:55,000
+It was close to this modern Bayesian interpretation.
+
+15
+00:02:55,000 --> 00:03:01,000
+But in the end of 19th century, there were increasing demand for more strict definition.
+
+16
+00:03:01,000 --> 00:03:26,000
+And then specifically then appeared this frequency based view so that the probability would be defined only as asymptotic property through infinite repetitions and frequency.
+
+17
+00:03:26,000 --> 00:03:45,000
+And then this interpretation limited also then the kind of the how to think about this inverse probability or using priors presenting experts information.
+
+18
+00:03:45,000 --> 00:03:52,000
+But this then happened to gain popularity to the apparent objectivity.
+
+19
+00:03:52,000 --> 00:04:04,000
+And it also happened that the books written in the mid 20th century, the frequentist ones were very cookbook like.
+
+20
+00:04:04,000 --> 00:04:13,000
+So that if you have this kind of data analysis, here's the test to use and that's it.
+
+21
+00:04:13,000 --> 00:04:25,000
+And then the Bayesian books were that you need to think about your model, the expert information and the modeling assumptions.
+
+22
+00:04:25,000 --> 00:04:34,000
+And it was more open ended, required more of thinking in different cases.
+
+23
+00:04:34,000 --> 00:04:44,000
+And this was also related to kind of what kind of problems these book authors handled themselves.
+
+24
+00:04:44,000 --> 00:04:52,480
+Ray Fisher used in the 1950s first term Bayesian to emphasize the difference.
+
+25
+00:04:52,480 --> 00:05:04,940
+He didn't mean it as a positive thing, but then Bayesian started to use term two because
+
+26
+00:05:04,940 --> 00:05:12,940
+alternative descriptions were that much longer.
+
+27
+00:05:12,940 --> 00:05:27,960
+I already mentioned the frequency interpretation and then the Bayesian probability theory then
+
+28
+00:05:27,960 --> 00:05:41,580
+differs that there are two types of uncertainty, aleatoric and epistemic, and I can illustrate them
+
+29
+00:05:41,580 --> 00:05:46,600
+so that I'll take a coin.
+
+30
+00:05:46,600 --> 00:05:48,760
+In the morning I had to check that I have coins.
+
+31
+00:05:48,760 --> 00:05:56,200
+I've not used CAS for a long time, but I did.
+
+32
+00:05:56,200 --> 00:06:02,820
+And then the frequency interpretation would be that we are flipping the coin, checking that
+
+33
+00:06:02,820 --> 00:06:09,820
+map as a head or then the European map.
+
+34
+00:06:09,820 --> 00:06:13,840
+And I could repeat this.
+
+35
+00:06:13,840 --> 00:06:25,840
+And now in this year it is called aleatoric, which comes from, you may have heard the Julius Caesar saying, alea jakta est.
+
+36
+00:06:25,840 --> 00:06:35,860
+So, the die has been drawn when he started the attack in the war.
+
+37
+00:06:35,860 --> 00:06:41,860
+And so in the same way as drawing a die, I'm drawing a coin and then it's completely random.
+
+38
+00:06:41,860 --> 00:06:50,860
+So, we are assuming that I'm not skilled enough that I would be able to get always certain size.
+
+39
+00:06:50,860 --> 00:06:57,880
+So, we have the aleatoric uncertainty to randomness.
+
+40
+00:06:57,880 --> 00:07:03,900
+But we have also possibility of having epistemic uncertainty due to lack of knowledge.
+
+41
+00:07:03,900 --> 00:07:08,900
+So, I can take this coin and I can choose which side I put up.
+
+42
+00:07:08,900 --> 00:07:11,900
+There's no randomness now.
+
+43
+00:07:11,900 --> 00:07:17,900
+This coin has a certain state and it's not going to change.
+
+44
+00:07:17,900 --> 00:07:24,900
+I know which side is up, but you have now lack of knowledge which side is up.
+
+45
+00:07:24,900 --> 00:07:29,900
+So, this is the other type of uncertainty.
+
+46
+00:07:29,900 --> 00:07:32,900
+It is now possible that this uncertainty changes.
+
+47
+00:07:32,900 --> 00:07:36,920
+So, if I go and show this.
+
+48
+00:07:36,920 --> 00:07:45,920
+Now, his uncertainty changes, but the others, you still lack the knowledge which side is up.
+
+49
+00:07:45,920 --> 00:07:53,920
+And this reflects that in the context of the world, the fact that the world is not going to change.
+
+50
+00:07:53,920 --> 00:08:04,920
+So, in the Bayesian inference, it's natural to think also probabilities and probability distributions for events that are happening just once.
+
+51
+00:08:04,920 --> 00:08:07,920
+That there's not going to be repetition.
+
+52
+00:08:07,920 --> 00:08:14,920
+It's just the one case or it is something that exists, but we haven't been able to observe it yet.
+
+53
+00:08:14,920 --> 00:08:21,920
+So, in the Alatari case, we are not able to obtain observations which could reduce this uncertainty.
+
+54
+00:08:21,920 --> 00:08:32,920
+So, if I flip the coin, I'm not able to see when it rolls around which side is going to come up.
+
+55
+00:08:32,920 --> 00:08:40,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+56
+00:08:40,920 --> 00:08:46,920
+And it's also possible that two observers have different Epistemic uncertainty.
+
+57
+00:08:46,920 --> 00:08:57,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+58
+00:08:57,920 --> 00:08:58,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+59
+00:08:58,920 --> 00:08:59,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+60
+00:08:59,920 --> 00:09:00,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+61
+00:09:00,920 --> 00:09:01,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+62
+00:09:01,920 --> 00:09:02,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+63
+00:09:02,920 --> 00:09:03,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+64
+00:09:03,920 --> 00:09:04,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+65
+00:09:04,920 --> 00:09:05,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+66
+00:09:05,920 --> 00:09:06,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+67
+00:09:06,920 --> 00:09:07,920
+So, in the Epistemic uncertainty, we can reduce the uncertainty by observation.
+
+68
+00:09:07,920 --> 00:09:22,480
+red and yellow chips. There's a yellow chip and there's a red chip. If I would tell you how many red and yellow chips there are,
+
+69
+00:09:24,720 --> 00:09:33,920
+then there would be this specific probability of red, the number of red divided by total number of chips, and we could denote it theta.
+
+70
+00:09:35,520 --> 00:09:48,880
+And then we could have this that, what is the probability that I pick next red chip? So it would be then directly from the
+
+71
+00:09:50,720 --> 00:10:03,120
+ratio of red from the total number of chips. And this would be then this kind of aleatoric example.
+
+72
+00:10:04,080 --> 00:10:10,720
+We would know the ratio and then the probability of if I put it the chip back, the probability of the next red
+
+73
+00:10:10,720 --> 00:10:20,400
+stays the same. But I did not tell you how many red and yellow chips there are. So there's now also
+
+74
+00:10:21,680 --> 00:10:27,520
+lack of knowledge. You don't know about the number of red and yellow chips.
+
+75
+00:10:32,480 --> 00:10:39,440
+Oops, so supposed to go to epistemic uncertainty. So in epistemic uncertainty, you don't know the ratio.
+
+76
+00:10:46,080 --> 00:10:54,560
+But we can learn by observing. So if I take here chips and now if I would get them
+
+77
+00:10:57,360 --> 00:11:03,680
+red, yellow, red, red. So already after four, you would at least know that they are both red and
+
+78
+00:11:03,680 --> 00:11:08,320
+yellow chips. Maybe you would guess that maybe they're more red ones because they are
+
+79
+00:11:09,280 --> 00:11:17,360
+already in the four draws. Red was more likely. And if I would keep picking up more and more
+
+80
+00:11:17,920 --> 00:11:22,480
+chips, you would be able to learn about this ratio.
+
+81
+00:11:25,840 --> 00:11:31,840
+If I always put the chips back, eventually, of course, you would have learned quite
+
+82
+00:11:31,840 --> 00:11:37,840
+accurately the ratio. And then there would be still remaining this electric uncertainty.
+
+83
+00:11:40,240 --> 00:11:47,920
+How likely I'll pick the next color. And then you can use Bayes' rule to find out
+
+84
+00:11:49,040 --> 00:11:58,880
+what we can know about the proportion of red ones after we get a certain number of draws. And this is then
+
+85
+00:11:59,040 --> 00:12:17,040
+the next week topic. This is related to now to your prerequisites example. You should have previously taken a course where there was already about maximum likelihood. So you know term likelihood.
+
+86
+00:12:17,040 --> 00:12:37,040
+So you know term likelihood. And then I want to remind you that we have now two different...
+
+87
+00:12:37,040 --> 00:12:43,040
+So you know term likelihood. And the same notation can mean two different things.
+
+88
+00:12:43,040 --> 00:12:53,720
+different things. We have the model. So I have the model for this pack of chips that if we know
+
+89
+00:12:53,720 --> 00:13:01,940
+theta, what is the probability of red chip for the next time? So the model would be describing only
+
+90
+00:13:01,940 --> 00:13:10,280
+the aleatoric uncertainty part if you would know how many chips there are. And the likelihood is a
+
+91
+00:13:10,280 --> 00:13:21,380
+function of then this unknown parameter theta. So in this case, the ratio. And then the likelihood is telling
+
+92
+00:13:21,380 --> 00:13:32,840
+then how likely some ratio is if you have observed red and certain number of red and yellow chips. And it's good to
+
+93
+00:13:33,860 --> 00:13:47,600
+look at this bit. I will talk about this also more next week. And then Bayes rule combines this
+
+94
+00:13:47,960 --> 00:13:54,620
+likelihood which is providing information about epistemic uncertainty and then transformed to updated
+
+95
+00:13:54,620 --> 00:14:05,720
+cluster uncertainty, which is again about this epistemic uncertainty. Now I had the coin flipping pack of chips
+
+96
+00:14:05,720 --> 00:14:27,200
+example and very simple. And I'm going to talk about concrete quality prediction and the immunosuppressant model.
+
+97
+00:14:28,640 --> 00:14:37,640
+So there are very difficult ones. And then one part of this probabilistic modeling is to describe how do we describe these mathematical
+
+98
+00:14:37,640 --> 00:14:54,560
+forms? What we already know, what we don't know. And then the easy part is using these equations, Bayes rule to update the uncertainty. But as I've already mentioned, they are the computational challenges.
+
+99
+00:14:54,560 --> 00:15:01,220
+And then I hinted also to this workflow.
+
+100
+00:15:01,220 --> 00:15:08,760
+We have the other parts, model checking and inference checking.
+
+101
+00:15:08,760 --> 00:15:14,180
+But also then important part is how do we present these results?
+
+102
+00:15:14,180 --> 00:15:16,860
+And you will learn about that too.

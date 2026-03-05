@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/EntryScene.unity
+    guid: e3dbe8cd31d6bcb4fa410040641d2583
+  - enabled: 0
+    path: Assets/Scenes/BDA Part UNO.unity
+    guid: e0f3ee7e1d6bbed498bf3155803aa7d7
+  - enabled: 0
+    path: Assets/Scenes/BDA Part TWO.unity
+    guid: b295e1439238eb3439aa866ed3b4fd09
+  - enabled: 0
+    path: Assets/Scenes/BDA Part ONE.unity
+    guid: f4980eb3b13fdec419e4e11b3d8fe91a
+  - enabled: 1
+    path: Assets/Scenes/BDA Part THREE.unity
+    guid: 799c6b0f5a39c5141b998374e42a3227
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: fe2ea0201d6c9024dbcd291eb2f0a74a, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 43df8ec0d4e911940902bf919c63d1b6, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 4aa67f02f83310c4f8904a0760d78acb, type: 2}

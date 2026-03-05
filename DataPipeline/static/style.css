@@ -1,0 +1,143 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* background: #f9f9f9; */
+  }
+  
+  /* Chat Container */
+  .chat-container {
+    width: 100%;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    /* background: #fff; */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Header with a Gradient */
+  .chat-header {
+    background: linear-gradient(to right, #26bb8a, #2575fc);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+  }
+  
+  /* Message Area */
+  .chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    /* background: #f2f2f2; */
+  }
+  
+  /* Message Styles */
+  .message {
+    margin-bottom: 12px;
+    display: flex;
+  }
+  
+  /* User Messages: align to right */
+  .message.user {
+    justify-content: flex-end;
+  }
+  
+  /* assistant Messages: align to left */
+  .message.assistant {
+    justify-content: flex-start;
+  }
+  
+  .bubble {
+    max-width:90%;
+    padding: 12px 18px;
+    border-radius: 20px;
+    word-wrap: break-word;
+    font-size: 1em;
+    line-height: 1.4;
+    white-space: pre-wrap;
+  }
+  
+  /* User Message Bubble Style */
+  .user .bubble {
+    background: #b3e5fc; /* Light Blue */
+    color: #000;
+    border-bottom-right-radius: 0;
+  }
+  
+  /* assistant Message Bubble Style */
+  .assistant .bubble {
+    background: #e1bee7; /* Light Purple */
+    color: #000;
+    border-bottom-left-radius: 0;
+  }
+  
+  /* Input Area */
+  .chat-input {
+    display: flex;
+    border-top: 1px solid #ddd;
+    background: #fff;
+  }
+  .chat-input input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    font-size: 1em;
+    outline: none;
+  }
+  .chat-input button {
+    padding: 15px 3%;
+    border-radius: 8px;
+    background: #2575fc;
+    color: #fff;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  .chat-input button:hover {
+    background: #388E3C;
+  }
+
+  .panic-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: black;
+}
+
+.panic-button {
+    font-size: 3em;
+    padding: 20px 40px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.panic-button:active {
+    background: darkred;
+}
+
+.thinking-bubble .bubble {
+  background: #f0f0f0; /* Light gray */
+  color: #666;
+  font-style: italic;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}

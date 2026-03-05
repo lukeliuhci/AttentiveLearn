@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="transparent" content="true">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Check Microphone  -->
+    <meta http-equiv="Permissions-Policy" content="microphone=()">
+
+    <title>Tutor Chat</title>
+
+     <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Socket IO over CDN  -->
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+
+    <!-- Marked library for Markdown parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- Chromium Built-In Voice Input -->
+  <script src="{{ url_for('static', filename='voiceInput.js') }}"></script>
+
+</head>
+
+<body>
+    <div class="chat-container">
+        <div class="chat-header">Tutor Chat</div>
+        <div class="chat-messages" id="chat-messages">
+          <!-- Chat messages will be appended here -->
+        </div>
+        <div class="chat-input">
+          <input type="text" id="messageInput" placeholder="Type a message..." autofocus>
+          <button onclick="sendMessage()">Send</button>
+          <button class="voice-button" onclick="startVoiceInput()">🎤</button>
+        </div>
+      </div>
+
+
+    <!-- Include external JavaScript file -->
+    <script src="{{ url_for('static', filename='chat2.js') }}" ></script>
+</body>
+</html>

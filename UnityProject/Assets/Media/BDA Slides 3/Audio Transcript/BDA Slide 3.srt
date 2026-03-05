@@ -1,0 +1,323 @@
+1
+00:00:00,000 --> 00:00:25,000
+Hey, good afternoon. So today I talk about binomial model and also it is the most simple model I can use then illustrate these useful concepts: observation model likelihood, posterior prior benefits of integration, posterior summaries and so on.
+
+2
+00:00:25,000 --> 00:00:50,000
+And it is also useful building block for you to be used later. And then reminding that then book chapter two has also then material on this binomial model and then you can find in the reading notes,
+
+3
+00:00:50,000 --> 00:00:57,000
+these notes which mention which parts you can skip and which parts to focus more.
+
+4
+00:00:57,000 --> 00:01:17,000
+So last week I had this example of backup chips with red and yellow chips. And then if we know how many red and yellow chips there are, we would then know what is the probability of getting a number of different types of data.
+
+5
+00:01:17,000 --> 00:01:23,000
+We would then know what is the probability of getting red chips when we pick it from the back.
+
+6
+00:01:23,000 --> 00:01:34,000
+We put it back in the back and then supple and then next one and we would have this probability event knowing it's theta.
+
+7
+00:01:36,000 --> 00:01:58,000
+And then if event one corresponds to red and then that probability theta and then the other option in that case was that they are yellow chips and that would be the event two. And then it has to be just one minus theta so that the total probability is one.
+
+8
+00:01:58,000 --> 00:02:22,000
+Now if I keep picking up these chips and so color and put it back and we would have then sequence of events. If I get red one, there was a probability of theta getting it. Another red theta, yellow probability of one minus theta and so on.
+
+9
+00:02:22,000 --> 00:02:30,000
+And we have then what is the joint probability of observing certain sequence of red and yellow chips.
+
+10
+00:02:30,000 --> 00:02:44,000
+These events when I pick one chip because I put it back. The theta doesn't change. These are independent and then we can combine these probabilities just by multiplying them.
+
+11
+00:02:44,000 --> 00:02:54,000
+Now if we don't care about the order. If we just care how many red and yellow chips I did get.
+
+12
+00:02:54,000 --> 00:03:10,000
+Then we can take into account what are all the possible orders that we could have seen these these certain number. And then we get these.
+
+13
+00:03:10,000 --> 00:03:38,000
+n wire and over y. The combinatorics so it's just counting how many different combinations they are. Which y red chips and n minus y yellow chips. And these keys are then probability how likely it is. If I would pick n chips we would see y red chips.
+
+14
+00:03:38,000 --> 00:04:06,000
+n wire and over y red chips. Now this the same thing that has been written as p y given theta and n can mean different things. Now when we are looking at this as a function of y. So function of how many red chips. We are calling it as an observation model.
+
+15
+00:04:06,000 --> 00:04:14,040
+So it's modeling what are the possible observations we might see. In this case, the
+
+16
+00:04:14,040 --> 00:04:22,260
+possible observations when it's number of red chips, it's discrete one. And for
+
+17
+00:04:22,260 --> 00:04:29,580
+example, we just pick one. The observation model is describing now the uncertainty,
+
+18
+00:04:29,580 --> 00:04:37,560
+the electric uncertainty. If we have equal number of red and yellow chips, theta is
+
+19
+00:04:37,560 --> 00:04:59,100
+half. And then we have probability of half observing zero red chips and probability of half observing one red chip. If I pick ten chips, this is like, if I would
+
+20
+00:04:59,100 --> 00:05:22,860
+repeat picking ten chips. This is the distribution, how likely we would see a certain number of red chips in bunch of ten chips. And we see it most likely is now theta is half. Most likely is... Let's see if we can get this working.
+
+21
+00:05:28,620 --> 00:05:58,600
+So, let's get started.
+
+22
+00:05:58,600 --> 00:06:22,600
+Yeah, great. A bit easier now with the tablet. So, with the theta, half most likely is that half of the chips we pick are red, which is 5. But then we see that we can see also other options.
+
+23
+00:06:22,600 --> 00:06:30,600
+But it's very unlikely that we would see just zero or we would say 10 red chips.
+
+24
+00:06:30,600 --> 00:06:37,600
+Now, I've also then added here the actual values.
+
+25
+00:06:37,600 --> 00:06:53,600
+So, here you see it's really close to zero. We see the most likely value. You see the range of values. We are able to evaluate these and these come straight from this equation.
+
+26
+00:06:53,600 --> 00:07:08,600
+Here's a different distribution. What if theta is 0.9? Very likely to get less than 6. Most likely value is 9.
+
+27
+00:07:08,600 --> 00:07:24,600
+Now, instead of thinking just this as an observation model, what if we had observed 6 red chips?
+
+28
+00:07:24,600 --> 00:07:34,600
+We can then look at the, based on the observation model, what is the probability of observing...
+
+29
+00:07:34,600 --> 00:07:51,600
+What is the probability of observing 6 from 10 peaks with theta 0.5? And we have that probability here, 0.21.
+
+30
+00:07:51,600 --> 00:08:00,600
+We can also compare then that how likely that same thing would have been if the theta would be 0.9.
+
+31
+00:08:00,600 --> 00:08:18,600
+So based on this we see that if we observe 6 red chips from 10, the probability is bigger to observe that value if theta is 0.5 than if theta is 0.9.
+
+32
+00:08:18,600 --> 00:08:26,600
+Now I changed the x axis to theta.
+
+33
+00:08:26,600 --> 00:08:40,600
+So here are the same. This was the probability of observing 6 given theta is 0.5. And this is the probability of observing 6 given theta is 0.9.
+
+34
+00:08:40,600 --> 00:08:59,600
+And I computed it now first with just 10 different theta values. But you can see that we are now learning something about theta. And now we change that. We are looking at this p y given theta n. Now as a function of theta. So we fixed.
+
+35
+00:08:59,600 --> 00:09:11,600
+We have observed y is 6. And we are then computing what is the value of this. It would then change the value of theta.
+
+36
+00:09:11,600 --> 00:09:26,600
+In case of a pack of chips the theta would be also discrete because we have always discrete number of chips. But I could also have something like a roulette. So all my circles are terrible.
+
+37
+00:09:26,600 --> 00:09:53,600
+So all my circles are terrible. So we have a bigger circle. And then we would have a sector. And then we would have some kind of arrow which we could roll. And it would have equal probability to go in any sector. Then these probabilities, like the size of the sector, angle of the sector, is continuous. And we can compute theta in more values.
+
+38
+00:09:53,600 --> 00:10:18,600
+And now need to remind that when we are using computers, we are computing theta only with finite number of values. We can't compute it continuously in infinite number of theta values. But already computing it at this many values, connecting the dots with the line, and removing the dots.
+
+39
+00:10:18,600 --> 00:10:19,600
+So it looks like continuous function.
+
+40
+00:10:19,600 --> 00:10:37,600
+It looks like continuous function. But this is really connected to later when we are discussing, when we are doing different integrations that, and using these distributions. That useful to remember.
+
+41
+00:10:37,600 --> 00:11:04,600
+that even if we draw continuous distributions. We have done that using only finite number of computations. So we go back to computational institute. But now, this is likelihood. So we had first observation model, which was describing, if you know theta, what is the probability of observing certain number of red chips.
+
+42
+00:11:04,600 --> 00:11:11,600
+So we have two red chips. But after we have observed six red chips, we can ask how likely each theta value is.
+
+43
+00:11:11,600 --> 00:11:38,600
+So we have two red chips is. Now, there's still one thing, then when we, that this function describes uncertainty. But it is not normalized distribution. We can easily see that, we now think of here. So this goes from about 0.2 to 0.2.2.
+
+44
+00:11:38,600 --> 00:11:45,600
+0.2 to 0.9. So this is the width of here is about 0.7. And then height.
+
+45
+00:11:45,600 --> 00:11:52,600
+Oh, I'm terrible. Uh, height is about 0.25. And if we then draw triangle. Yeah, I will fix this to work better during the break. So this is the width of here is about 0.7. And then height.
+
+46
+00:11:52,600 --> 00:12:01,600
+0.7. So this is the width of here is about 0.7. And then height is about 0.25. And if we then draw triangle.
+
+47
+00:12:01,600 --> 00:12:30,600
+draw triangle. Yeah I will fix this to work better during the break. So 0.7 times 1/4 we get something like well let's let's run from the below to 0.8.
+
+48
+00:12:30,600 --> 00:12:50,600
+And then divided by 4 that's 0.2 and then because of the triangle we divide by 2 so we get the area is about 0.1. So it's and we know that the distribution should integrate to 1. So it's not normal.
+
+49
+00:12:50,600 --> 00:13:08,600
+And yeah in R this integrate function that does numeric integration and it agrees with my approximate drawing of triangle there. So this is not yet normalized. So if we want to use this as uncertainty presentation for the value of theta we need to normalize it.
+
+50
+00:13:08,600 --> 00:13:26,600
+Still reminding the difference between observation model and likelihood. We can think of also joint distribution for unknown theta and unknown observations. And then both the observation model and the likelihood.
+
+51
+00:13:26,600 --> 00:13:44,600
+They are proportional to this joint distribution. We are just looking fixing something something and then looking at it as a function of other thing. And then we normalize it. So the base rule.
+
+52
+00:13:44,600 --> 00:13:51,880
+fixing something and then looking at it as a function of other thing. And then we normalize.
+
+53
+00:13:55,240 --> 00:14:05,240
+So the base rule, you know this beforehand, so we have here a likelihood term and then we have prior
+
+54
+00:14:06,200 --> 00:14:11,560
+and then we have the normalization term. So let's see how we get to that normalization term. So it's
+
+55
+00:14:11,560 --> 00:14:22,440
+just what we have above the line integrated over theta and that's it. We start with uniform prior,
+
+56
+00:14:22,440 --> 00:14:31,240
+so we check the prior just to one. So we then have the above just the likelihood
+
+57
+00:14:32,760 --> 00:14:37,320
+and then for the below we just need to make that integral.
+
+58
+00:14:38,520 --> 00:14:47,000
+Now we can just already cancel these combinatorics there and then we just need to find out what is this
+
+59
+00:14:47,720 --> 00:14:56,520
+integral here. Now we mark that integral here with the jet, which is a common thing to use the unknown
+
+60
+00:14:56,520 --> 00:15:06,360
+normalization term in the jet and we compute that. So it's just the integral over this and then it happens to be gamma
+
+61
+00:15:07,160 --> 00:15:11,320
+based on using gamma functions. So this exact analytic solution there.
+
+62
+00:15:13,320 --> 00:15:19,960
+We can evaluate. So previously, I thought you we can use this integrate function
+
+63
+00:15:21,160 --> 00:15:25,400
+and now we get the normalization term and we can compare it to these gamma terms.
+
+64
+00:15:26,520 --> 00:15:31,800
+Notice this integral is now different from what I had previously when I integrated just over the
+
+65
+00:15:31,800 --> 00:15:35,560
+likelihood because we have also dropped out the combinatorics part.
+
+66
+00:15:37,720 --> 00:15:44,760
+But yeah, numerical integration over this is the same as with these gamma functions.
+
+67
+00:15:45,880 --> 00:15:54,360
+Usually instead of gammas we use log gammas because of limitation of floating point presentations, which are discussed in a later lecture in more detail.
+
+68
+00:15:56,280 --> 00:15:59,880
+So that's it. So we did find out
+
+69
+00:16:01,400 --> 00:16:06,120
+that normalization term and now this is then normalized posterior distribution.
+
+70
+00:16:07,560 --> 00:16:13,160
+And here's the previous example with the six red chips.
+
+71
+00:16:15,800 --> 00:16:21,000
+And then this is called beta distribution. Where the parameters are such that
+
+72
+00:16:22,120 --> 00:16:27,640
+number of red chips plus one and then the number of yellow chips plus one.
+
+73
+00:16:32,680 --> 00:16:38,920
+They are in R and Python. These functions. Some of them you did already
+
+74
+00:16:40,120 --> 00:16:45,720
+experiment in the assigned one and then which can compute for these different things.
+
+75
+00:16:52,520 --> 00:16:56,440
+So it was we had the analytical solution when we are integrating
+
+76
+00:16:58,360 --> 00:17:05,560
+from zero to one from zero to one. But then there is no analytic solution if we want to compute
+
+77
+00:17:07,320 --> 00:17:12,760
+integral up to something like what is the probability that this is below half.
+
+78
+00:17:15,320 --> 00:17:24,440
+We would integrate this PDF until the point half and then there's no analytic solution.
+
+79
+00:17:24,440 --> 00:17:31,880
+R uses continued fraction with weighting factors and asymptotic expansion. That's fancy and fast
+
+80
+00:17:31,880 --> 00:17:42,200
+approach. Laplace did not have R and developed normal approximation, known also as Laplace
+
+81
+00:17:42,200 --> 00:17:47,140
+approximation because he didn't know then how to compute this beta c.
